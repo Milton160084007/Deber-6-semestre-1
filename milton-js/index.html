@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milton Toasa - Hoja de Vida</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Milton Ramiro Toasa Cevallos</h1>
+        <p>Técnico en Computación | Chofer Profesional</p>
+    </header>
+
+    <nav>
+        <a href="#datos">Datos Personales</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#calculadora">Calculadora</a>
+        <a href="#referencias">Referencias</a>
+    </nav>
+
+    <div class="contenedor">
+
+
+        <div class="seccion" id="datos">
+            <h2>Datos Personales</h2>
+            <table class="datos-tabla">
+                <tr><td>Nombres completos:</td><td>Milton Ramiro Toasa Cevallos</td></tr>
+                <tr><td>Dirección:</td><td>Cotopaxi y Logroño, Barrio "El Chofer"</td></tr>
+                <tr><td>Ciudad / Provincia / País:</td><td>Puyo / Pastaza / Ecuador</td></tr>
+                <tr><td>Teléfono:</td><td>0963181195</td></tr>
+                <tr><td>Correo electrónico:</td><td>miltoasa@yahoo.es</td></tr>
+                <tr><td>Cédula de identidad:</td><td>1600840076</td></tr>
+                <tr><td>Fecha de nacimiento:</td><td>24-08-2001 (24 años)</td></tr>
+                <tr><td>Autodeterminación étnica:</td><td>Mestizo</td></tr>
+                <tr><td>Discapacidad:</td><td>No</td></tr>
+                <tr><td>Enfermedad catastrófica:</td><td>No</td></tr>
+            </table>
+        </div>
+
+
+        <div class="seccion" id="educacion">
+            <h2>Instrucción Formal</h2>
+            <div class="item">
+                <h3>Unidad Educativa Fiscomisional "Álvaro Valladares"</h3>
+                <div class="cargo">Bachiller en Ciencias Generales</div>
+            </div>
+        </div>
+
+
+        <div class="seccion" id="experiencia">
+            <h2>Experiencia</h2>
+
+            <div class="item">
+                <h3>Mesero</h3>
+                <div class="ubicacion">Atención al cliente en restaurantes</div>
+            </div>
+
+            <div class="item">
+                <h3>Atención Al Cliente</h3>
+                <div class="ubicacion">Servicio y atención directa al cliente</div>
+            </div>
+
+            <div class="item">
+                <h3>Chofer Profesional</h3>
+                <div class="cargo">Licencia Tipo "C"</div>
+            </div>
+
+            <div class="item">
+                <h3>Técnico en Computación</h3>
+                <div class="ubicacion">Ensamble y mantenimientos de computadoras</div>
+            </div>
+        </div>
+
+
+        <div class="seccion" id="habilidades">
+            <h2>Habilidades</h2>
+            <ul>
+                <li>Atención al cliente</li>
+                <li>Chofer Profesional - Licencia Tipo "C"</li>
+                <li>Ensamble y mantenimiento de computadoras</li>
+                <li>Inglés medio B1</li>
+                <li>Manejo de Word y Excel</li>
+                <li>Manejo de herramientas tecnológicas</li>
+            </ul>
+        </div>
+
+
+        <div class="seccion" id="calculadora">
+            <h2>Calculadora JavaScript</h2>
+
+            <form id="formCalculadora">
+
+                <label for="num1">Número 1:</label>
+                <input type="number" id="num1" step="any" required placeholder="Ingrese un número">
+
+                <label for="operacion">Operación:</label>
+                <select id="operacion">
+                    <option value="sumar">+ (Sumar)</option>
+                    <option value="restar">− (Restar)</option>
+                    <option value="multiplicar">× (Multiplicar)</option>
+                    <option value="dividir">÷ (Dividir)</option>
+                </select>
+
+                <label for="num2">Número 2:</label>
+                <input type="number" id="num2" step="any" required placeholder="Ingrese un número">
+
+                <button type="submit">Calcular</button>
+
+            </form>
+
+            <h3 id="resultado" style="display:none; margin-top:15px; color:#1a5276;"></h3>
+        </div>
+
+
+        <div class="seccion" id="referencias">
+            <h2>Referencias Personales</h2>
+
+            <p><strong>Licda. Blanca Marlene Cevallos Rosero</strong><br>
+            Teléfono: 0982618287</p>
+
+            <p><strong>Ing. Fausto David Toasa Romo</strong><br>
+            Teléfono: 0993472349</p>
+        </div>
+
+    </div>
+
+    <footer>
+        &copy; 2025 Milton Ramiro Toasa Cevallos - Página Personal con JavaScript
+    </footer>
+
+    <script src="operaciones.js"></script>
+
+</body>
+</html>
